@@ -1,0 +1,14 @@
+{
+	"name": "koyama0318-plugins",
+	"owner": {
+		"name": "koyama0318",
+		"url": "https://github.com/koyama0318/koyama0318-marketplace"
+	},
+	"plugins": [
+		{
+			"name": "dlc-light",
+			"source": "./plugins/dlc-light",
+			"description": ""
+		}
+	]
+}
