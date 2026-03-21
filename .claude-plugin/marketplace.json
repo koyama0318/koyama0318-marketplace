@@ -6,8 +6,8 @@
 	},
 	"plugins": [
 		{
-			"name": "dlc-light",
-			"source": "./plugins/dlc-light",
+			"name": "aidlc-light",
+			"source": "./plugins/aidlc-light",
 			"description": ""
 		}
 	]
