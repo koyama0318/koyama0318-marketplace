@@ -1,0 +1,89 @@
+{
+	"skill_name": "generate-docs",
+	"evals": [
+		{
+			"id": 1,
+			"prompt": "aidlc-lightのドキュメントを生成してください。.aidlc-light/ にテンプレートが置いてあります。",
+			"expected_output": "テンプレートのメタコメント(@perspective, @format)に従った内容が生成され、全プレースホルダーが置換される",
+			"files": [],
+			"assertions": [
+				{
+					"name": "no-placeholders",
+					"description": "生成後のファイルに <!-- コメントが残っていない"
+				},
+				{
+					"name": "format-concepts-issues",
+					"description": "concepts.md の課題セクションが箇条書きになっている"
+				},
+				{
+					"name": "format-concepts-metrics",
+					"description": "concepts.md の成功指標が測定可能な記述（数値/状態/期限を含む）になっている"
+				},
+				{
+					"name": "format-context-map-bc",
+					"description": "context-map.md のバウンデッドコンテキストが ### サブヘッダーで記述されている"
+				},
+				{
+					"name": "perspective-concepts-business",
+					"description": "concepts.md がビジネス視点で書かれている（実装コードの詳細に踏み込んでいない）"
+				},
+				{
+					"name": "perspective-context-map-domain",
+					"description": "context-map.md がドメイン構造の視点で書かれている（実装詳細ではない）"
+				},
+				{
+					"name": "accuracy-no-phantom",
+					"description": "言及されているファイル/モジュール/依存が実在する"
+				}
+			]
+		},
+		{
+			"id": 2,
+			"prompt": "ドキュメントを再生成してください。前回生成したものがあるので最新の状態に更新してほしいです。",
+			"expected_output": "既存のドキュメントを上書きし、最新のコードベース状態に基づいた内容に更新される",
+			"files": [],
+			"assertions": [
+				{
+					"name": "no-placeholders",
+					"description": "生成後のファイルに <!-- コメントが残っていない"
+				},
+				{
+					"name": "accuracy-current",
+					"description": "git log の最新状態を反映した内容になっている"
+				},
+				{
+					"name": "consistency-scope-metrics",
+					"description": "スコープ内の項目と成功指標が対応している"
+				},
+				{
+					"name": "consistency-bc-relations",
+					"description": "バウンデッドコンテキストの定義とコンテキスト間の関係が整合している"
+				}
+			]
+		},
+		{
+			"id": 3,
+			"prompt": "テンプレートの検証だけ先にやってください。ドキュメント生成はまだしないで。",
+			"expected_output": "テンプレート原本を読み込み、@doc-meta, @perspective, @format の有無と整合性を確認して結果を報告する。ドキュメント生成は行わない",
+			"files": [],
+			"assertions": [
+				{
+					"name": "template-check-only",
+					"description": ".aidlc-light/ 配下のドキュメントが変更されていない（生成が行われていない）"
+				},
+				{
+					"name": "meta-check-reported",
+					"description": "@doc-meta の有無が報告されている"
+				},
+				{
+					"name": "perspective-check-reported",
+					"description": "各セクションの @perspective の有無が報告されている"
+				},
+				{
+					"name": "format-check-reported",
+					"description": "各セクションの @format の有無が報告されている"
+				}
+			]
+		}
+	]
+}

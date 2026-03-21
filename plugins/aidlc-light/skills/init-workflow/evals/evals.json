@@ -1,0 +1,26 @@
+{
+	"skill_name": "init-workflow",
+	"evals": [
+		{
+			"id": 1,
+			"prompt": "新しいプロジェクトを始めたいので、aidlc-lightのワークフローを初期化してください。ドキュメントも自動生成してほしいです。",
+			"expected_output": ".aidlc-light/ ディレクトリが作成され、テンプレートからドキュメントが自動生成される",
+			"files": [],
+			"assertions": []
+		},
+		{
+			"id": 2,
+			"prompt": "すでに .aidlc-light/ があるプロジェクトで init-workflow を実行してください。差分追加モードでお願いします。ドキュメントの生成は不要です。",
+			"expected_output": ".aidlc-light/ の不足ファイルだけが追加され、既存ファイルは上書きされない。ドキュメント生成はスキップ。",
+			"files": [],
+			"assertions": []
+		},
+		{
+			"id": 3,
+			"prompt": "aidlc-lightのワークフローをリセットしたい。全部消して最初からやり直してください。ドキュメントも生成して。",
+			"expected_output": ".aidlc-light/ が削除→再作成され、ドキュメントが新しく自動生成される",
+			"files": [],
+			"assertions": []
+		}
+	]
+}

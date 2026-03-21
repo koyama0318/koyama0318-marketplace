@@ -1,0 +1,20 @@
+{
+  "root": ".aidlc-light",
+  "directories": [
+    "prd",
+    "prd/user-stories",
+    "design",
+    "decisions",
+    "backlog"
+  ],
+  "files": [
+    {
+      "path": "prd",
+      "template": "concepts.md"
+    },
+    {
+      "path": "design",
+      "template": "context-map.md"
+    }
+  ]
+}

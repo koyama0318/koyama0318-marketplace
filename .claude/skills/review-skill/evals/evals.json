@@ -1,0 +1,23 @@
+{
+  "skill_name": "review-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "aidlc-light プラグインのスキルをレビューして。plugins/aidlc-light にある",
+      "expected_output": "全スキル（hello, init-workflow, scaffold, generate-docs）に対するチェックリスト形式のレビュー結果。pass/fail判定と改善提案を含む。hello スキルがプレースホルダーであることを指摘する。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "plugins/aidlc-light/skills/scaffold のスキルをチェックしてほしい。ベストプラクティスに沿ってるか見て",
+      "expected_output": "scaffold スキル単体のレビュー。ディレクトリ構成、メタデータ、本文品質、コード化度合い、テスト有無のチェック結果。scaffold.sh や config.json の品質にも言及する。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "init-workflow が scaffold と generate-docs を使ってるんだけど、この main/sub の関係が正しいかレビューして",
+      "expected_output": "main/sub構造のレビュー。init-workflow(main)とscaffold, generate-docs(sub)の内包関係、READMEへの記載状況、subの自律性チェック結果を含む。",
+      "files": []
+    }
+  ]
+}
