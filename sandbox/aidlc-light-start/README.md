@@ -22,3 +22,9 @@
   }
 }
 ```
+
+## setup local
+
+```sh
+claude --plugin-dir ../../plugins/aidlc-light
+```
